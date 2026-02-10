@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación de San Valentín</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>💘 Maria Elizabeth Leon Hernandez, ¿Te gustaria ser mi San Valentín? 💘</h1>
+    </header>
+
+    <main>
+        <section class="mensaje">
+            <p>
+                Desde que te conoci haz sido una gran persona conmigo.
+                Y este 14 de febrero quiero compartirlo contigo 💕
+            </p>
+        </section>
+
+        <section class="detalles">
+            <h2>📅 Detalles de la cita</h2>
+            <ul>
+                <li><strong>Fecha:</strong> 14 de febrero</li>
+                <li><strong>Hora:</strong> Despues de tu examen</li>
+                <li><strong>Lugar:</strong> Un hermoso y lindo Picnic</li>
+            </ul>
+	</section>
+
+     <section class="respuesta">
+    <h2>¿Aceptas la cita?</h2>
+    <button onclick="respuesta('💖 Ya tenemos una cita, te veo el sábado 💖')">
+        Sí 💖
+    </button>
+    <button onclick="respuesta('😍 Me alegra que aceptaras, te veo el sábado 😍')">
+        ¡Claro que sí! 😍
+    </button>
+
+    <p id="mensajeRespuesta"></p>
+</section>
+
+    </main>
+
+    <footer>
+        <p>Hecho con cariño para ti 💌</p>
+    </footer>
+
+<img src="https://i.pinimg.com/originals/78/b9/b9/78b9b90a9c781cef7359618621e8bd24.jpg" 
+     alt="Imagen desde internet" width="300">
+
+<script>
+    function respuesta(mensaje) {
+        document.getElementById("mensajeRespuesta").innerHTML = mensaje;
+    }
+</script>
+
+</body>
+</html>
